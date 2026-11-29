@@ -1,0 +1,8 @@
+version: 1
+challenge: api-pedidos
+compose: docker-compose.yml
+entrypoint:
+  service: api
+  port: 8080
+  health: /health
+resources: small
